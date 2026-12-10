@@ -1,3 +1,3 @@
-window.EVA_CONFIG = {
-  ADMIN_PASSWORD: "اtata305xxxcom"
+window.EYA_CONFIG = {
+  ADMIN_PASSWORD: "tata305xxxcom"
 };
