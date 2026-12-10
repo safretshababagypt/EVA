@@ -1,1 +1,3 @@
-// EYA ADMIN CONFIGURATION\n// Replace the text below with your own password before using the demo.\n// IMPORTANT: This password is visible in browser source code. It is NOT secure for a public production website.\nwindow.EYA_CONFIG = {\n  ADMIN_PASSWORD: "PUT_YOUR_PASSWORD_HERE"\n};\n
+window.EVA_ADMIN_PASSWORD = "175432";
+window.ADMIN_PASSWORD = "175432";
+window.EVA_CONFIG = { adminPassword: "175432" };
